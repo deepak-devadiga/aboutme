@@ -1,0 +1,242 @@
+{
+  "seo": {
+    "title": "Deepak KB | Senior Technical Lead — Angular & Node.js Architect",
+    "description": "Front-end Engineering Leader with nearly 11 years of experience in Angular, React.js, Ionic, Micro Front-Ends, and Node.js across Healthcare, Fintech, Insurance, and Compliance.",
+    "url": "https://deepak-devadiga.github.io/aboutme/",
+    "keywords": [
+      "Deepak KB",
+      "Senior Technical Lead",
+      "Angular Architect",
+      "Node.js",
+      "Micro Front-end",
+      "React.js",
+      "Ionic",
+      "FileKit",
+      "GameKit",
+      "Bengaluru"
+    ]
+  },
+  "profile": {
+    "name": "Deepak KB",
+    "headline": "Senior Technical Lead | Angular & Node.js Architect | Front-end Engineering Leader",
+    "preferredLocation": "Bengaluru, India",
+    "email": "deepucsait@gmail.com",
+    "phone": "+91-7045880819",
+    "tagline": "Energize Software Development initiatives by emphasizing in leading and delivering accessible, high-performance Web and Hybrid Applications by utilizing expertise in Angular, ReactJs, Ionic and modern Front-end Architectures while mentoring teams and driving technical excellence, preferably in Bengaluru.",
+    "summary": [
+      "Results-driven Front-end Engineering Leader with nearly 11 years of experience in Front-End Technologies and Full-Stack Solutions ensuring high standards of code quality and performance optimization across Healthcare, Fintech, Insurance, and Compliance domains.",
+      "Currently working as a Senior Technical Lead at Robosoft Technologies, driving front-end architecture, establishing coding standards, and mentoring high-performing teams.",
+      "Expertise in front-end frameworks such as Angular, Ionic, ReactJs alongside back-end technologies including Node.js, MongoDB and ExpressJs facilitated a well-rounded approach to software development.",
+      "Excellence in implementing micro front-end architecture to enhance scalability and modularity, while managing end-to-end development lifecycles in collaboration with cross-functional stakeholders to deliver high-quality, business-aligned releases."
+    ],
+    "languages": ["English", "Hindi", "Kannada"],
+    "socials": [
+      {
+        "label": "GitHub",
+        "url": "https://github.com/deepak-devadiga",
+        "icon": "github"
+      },
+      {
+        "label": "LinkedIn",
+        "url": "https://www.linkedin.com/in/kbdeepak",
+        "icon": "linkedin"
+      },
+      {
+        "label": "Email",
+        "url": "mailto:deepucsait@gmail.com",
+        "icon": "email"
+      },
+      {
+        "label": "Phone",
+        "url": "tel:+917045880819",
+        "icon": "phone"
+      }
+    ]
+  },
+  "coreCompetencies": [
+    "Front-end Development Strategies",
+    "Software Development Life Cycle",
+    "Frontend Architecture & Scalable UI Design",
+    "Angular, ReactJS Development, Node.js Back-end Integration",
+    "Hybrid Mobile Development",
+    "REST API Integration & Microservices",
+    "Collaboration",
+    "Performance Optimization & Code Refactoring",
+    "Component Library Design & Reusability Standards",
+    "Agile/Scrum Delivery & Sprint Planning"
+  ],
+  "skills": [
+    {
+      "category": "Front-End Technologies",
+      "items": ["Angular", "React.js", "Ionic"]
+    },
+    {
+      "category": "Back-End Technologies",
+      "items": ["Node.js", "MongoDB", "Express.js"]
+    },
+    {
+      "category": "Databases",
+      "items": ["MongoDB", "MySQL", "Oracle SQL"]
+    },
+    {
+      "category": "Cloud & DevOps",
+      "items": ["AWS", "Azure", "Kubernetes"]
+    },
+    {
+      "category": "Real-Time & Communication",
+      "items": ["Socket.io"]
+    },
+    {
+      "category": "CMS",
+      "items": ["Drupal"]
+    }
+  ],
+  "experience": [
+    {
+      "id": "robosoft-lead",
+      "role": "Senior Technical Lead (Angular/Node.js)",
+      "organization": "Robosoft Technologies",
+      "location": "Udupi",
+      "period": "Mar 2022 – Present",
+      "current": true,
+      "summary": [
+        "Leading architecture and implementation of scalable front-end solutions for enterprise and consumer applications aligned to business goals.",
+        "Mentoring and guiding developers; defining coding standards and build reusable component libraries.",
+        "Partnering with product and design teams to deliver high-quality, performance-optimized applications.",
+        "Conducting code reviews and drive engineering excellence through continuous feedback and knowledge sharing.",
+        "Managing seamless integration of back-end services with front-end systems to ensure smooth data flow and UX.",
+        "Optimizing performance through proactive tuning, debugging, and responsiveness improvements.",
+        "Driving adoption of micro front-end architecture to enable modular development and independent deployments.",
+        "Translating business requirements into clear technical specifications in collaboration with stakeholders.",
+        "Maintaining complete technical documentation to ensure long-term knowledge continuity."
+      ],
+      "highlights": [
+        "Successfully implemented architecture for payment process in Mutual Fund Application.",
+        "Led a team of 15 developers in delivering a complex hybrid application.",
+        "Established scalable design system libraries to drive consistency and efficiency, earned strong stakeholder appreciation for its innovative features and user-friendly experience."
+      ],
+      "techStack": ["Angular", "Node.js", "Micro Front-Ends", "Design Systems", "Azure"]
+    },
+    {
+      "id": "citiustech-lead",
+      "role": "Technical Lead (Angular/ReactJS)",
+      "organization": "Citiustech Healthcare Private Limited",
+      "location": "Bengaluru",
+      "period": "Sep 2021 – Mar 2022",
+      "summary": [
+        "Directed the front-end development efforts for healthcare-focused web and hybrid applications, ensuring compliance with industry standards and best practices.",
+        "Crafted scalable UI solutions that facilitated seamless API integration, enhancing the overall functionality and user experience of applications.",
+        "Managed sprint planning and estimation processes, ensuring that project timelines were met while maintaining high standards of quality and performance.",
+        "Collaborated closely with UX/UI designers to translate wireframes and prototypes into functional user interfaces, ensuring a cohesive and engaging user experience.",
+        "Conducted regular team meetings to assess project progress, address challenges, and align on priorities, fostering a transparent and communicative team culture.",
+        "Implemented agile methodologies to streamline development processes, resulting in improved efficiency and adaptability to changing project requirements."
+      ],
+      "techStack": ["Angular", "React.js", "REST APIs", "Agile/Scrum"]
+    },
+    {
+      "id": "robosoft-sse",
+      "role": "Senior Software Engineer (Ionic/Angular)",
+      "organization": "Robosoft Technologies",
+      "location": "Udupi",
+      "period": "Jul 2018 – Sep 2021",
+      "summary": [
+        "Designed hybrid mobile and web applications using Ionic, Angular, and React.",
+        "Built responsive UI components and integrated RESTful APIs.",
+        "Optimized application performance, resolved defects, and partnered with QA to ensure high-quality releases."
+      ],
+      "techStack": ["Ionic", "Angular", "React", "RESTful APIs"]
+    },
+    {
+      "id": "majesco-se",
+      "role": "Software Engineer (AngularJS)",
+      "organization": "Majesco Ltd.",
+      "location": "Navi Mumbai",
+      "period": "Jun 2015 – Jul 2018",
+      "summary": [
+        "Built UI components for insurance domain web applications using Angular and JavaScript.",
+        "Delivered responsive, cross-browser compatible interfaces.",
+        "Collaborated with back-end teams for API integration, testing, and production support."
+      ],
+      "techStack": ["AngularJS", "JavaScript", "Insurance Domain"]
+    }
+  ],
+  "projects": [
+    {
+      "id": "filekit",
+      "title": "FileKit",
+      "organization": "Personal Project",
+      "domain": "Personal / Open Source",
+      "tools": ["Web", "GitHub Pages", "TypeScript"],
+      "description": "Web application built and hosted on GitHub Pages for working with files in the browser.",
+      "liveUrl": "https://deepak-devadiga.github.io/filekit/",
+      "repoUrl": "https://github.com/deepak-devadiga/filekit"
+    },
+    {
+      "id": "gamekit",
+      "title": "GameKit",
+      "organization": "Personal Project",
+      "domain": "Personal / Open Source",
+      "tools": ["Web", "GitHub Pages", "Interactive UI"],
+      "description": "Interactive web application built and deployed on GitHub Pages.",
+      "liveUrl": "https://deepak-devadiga.github.io/gamekit/",
+      "repoUrl": "https://github.com/deepak-devadiga/gamekit"
+    },
+    {
+      "id": "bsi-auditing",
+      "title": "British Standards Institution Auditing",
+      "organization": "Robosoft Technologies",
+      "domain": "Compliance",
+      "tools": ["Angular", "Node.Js", "Azure"],
+      "description": "Developed Angular front-end and Node.js back-end for a business compliance and auditing application."
+    },
+    {
+      "id": "ge-healthcare",
+      "title": "GE Healthcare Application",
+      "organization": "CitiusTech",
+      "domain": "Healthcare",
+      "tools": ["ReactJS", "NodeJs", "AWS", "Socket.io"],
+      "description": "Contributed to a healthcare collaboration platform enabling real-time communication and diagnostic findings exchange between doctors and radiologists."
+    },
+    {
+      "id": "cs-work-capitaland",
+      "title": "CS Work (Capitaland)",
+      "organization": "Robosoft Technologies",
+      "domain": "Real Estate",
+      "tools": ["Angular", ".NET Core", "MySQL"],
+      "description": "Built Angular front-end modules for an enterprise real estate management platform."
+    },
+    {
+      "id": "axis-investor-app",
+      "title": "Axis Mutual Fund - Investor App",
+      "organization": "Robosoft Technologies",
+      "domain": "Fintech",
+      "tools": ["Angular 8", "Ionic 4", "Java Spring", "Hibernate", "Drupal"],
+      "description": "Designed a hybrid web and mobile application using Angular 8 and Ionic 4, enabling investors to manage and track mutual fund investments."
+    },
+    {
+      "id": "ifa-connect",
+      "title": "IFA Connect (Axis Mutual Fund)",
+      "organization": "Robosoft Technologies",
+      "domain": "Fintech",
+      "tools": ["Ionic Angular", "Angular 6", "Ionic 3", "Java (Play Framework)"],
+      "description": "Developed a hybrid web and mobile application allowing distributors to manage investor portfolios and track investment performance."
+    },
+    {
+      "id": "nyl-insurance",
+      "title": "NYL (New York Life Insurance)",
+      "organization": "Majesco Ltd.",
+      "domain": "Insurance",
+      "tools": ["Angular", "Java (Spring Framework)", "Hibernate", "Oracle SQL", "Drool Tools"],
+      "description": "Worked on life insurance software product with reusable architecture, supporting employee associations and citizens across New York and the USA."
+    }
+  ],
+  "education": [
+    {
+      "degree": "BE (Computer Science)",
+      "institution": "Dr. Ambedkar Institute of Technology",
+      "location": "Bengaluru",
+      "year": "2013"
+    }
+  ],
+  "softSkills": ["Collaboration", "Analytical", "Quick Learner", "Time Management"]
+}

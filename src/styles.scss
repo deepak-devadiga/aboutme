@@ -1,1 +1,158 @@
-/* You can add global styles to this file, and also import other style files */
+:root {
+  --paper: #faf6ee;
+  --paper-alt: #f2ece0;
+  --surface: #ffffff;
+  --ink: #141619;
+  --ink-soft: #484e56;
+  --ink-faint: #777e87;
+
+  --coral: #ff5a36;
+  --cobalt: #2563eb;
+  --sun: #f5b700;
+  --mint: #10b981;
+
+  --line: rgba(20, 22, 25, 0.12);
+  --line-dark: rgba(20, 22, 25, 0.24);
+
+  --r-sm: 10px;
+  --r-md: 18px;
+  --r-lg: 28px;
+  --r-pill: 999px;
+
+  --shadow-pop: 0 12px 28px -12px rgba(20, 22, 25, 0.16);
+  --shadow-sticker: 4px 4px 0px var(--ink);
+
+  --font-display: 'Space Grotesk', -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-body: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-mono: 'JetBrains Mono', monospace;
+
+  --ease-elastic: cubic-bezier(0.34, 1.56, 0.64, 1);
+  --ease-smooth: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+  background-color: var(--paper);
+  color: var(--ink);
+  font-family: var(--font-body);
+  -webkit-font-smoothing: antialiased;
+}
+
+body {
+  min-height: 100dvh;
+  background-color: var(--paper);
+  background-image: radial-gradient(rgba(20, 22, 25, 0.08) 1px, transparent 1px);
+  background-size: 24px 24px;
+  color: var(--ink);
+  line-height: 1.65;
+  overflow-x: hidden;
+}
+
+::selection {
+  background: var(--sun);
+  color: var(--ink);
+}
+
+h1,
+h2,
+h3,
+h4 {
+  font-family: var(--font-display);
+  letter-spacing: -0.03em;
+  line-height: 1.12;
+  color: var(--ink);
+}
+
+.container {
+  width: min(1160px, 100% - 2.5rem);
+  margin-inline: auto;
+
+  @media (max-width: 640px) {
+    width: min(1160px, 100% - 1.35rem);
+  }
+}
+
+.playful-card {
+  background: var(--surface);
+  border: 2px solid var(--ink);
+  border-radius: var(--r-md);
+  box-shadow: var(--shadow-sticker);
+  transition:
+    transform 0.32s var(--ease-elastic),
+    box-shadow 0.32s var(--ease-elastic),
+    border-color 0.25s ease;
+
+  &:hover {
+    transform: translate(-3px, -5px) rotate(-0.4deg);
+    box-shadow: 7px 9px 0px var(--ink);
+  }
+}
+
+.extra-playful .playful-card:hover {
+  transform: translate(-4px, -8px) rotate(1.1deg);
+  box-shadow: 8px 11px 0px var(--coral);
+}
+
+[appReveal] {
+  opacity: 1;
+  transform: translateY(0);
+  animation: popReveal 0.65s var(--ease-smooth) var(--reveal-delay, 0ms) both;
+}
+
+@keyframes popReveal {
+  from {
+    opacity: 0;
+    transform: translateY(18px) scale(0.98);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+@keyframes spinSlow {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes wiggleFloat {
+  0%,
+  100% {
+    transform: translateY(0px) rotate(0deg);
+  }
+  50% {
+    transform: translateY(-7px) rotate(2deg);
+  }
+}
+
+@keyframes marqueeTrack {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
