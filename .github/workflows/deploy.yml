@@ -28,7 +28,7 @@ jobs:
           cache: 'npm'
 
       - name: Install dependencies
-        run: npm install
+        run: npm ci
 
       - name: Inject private portfolio JSON from secret (if set)
         env:
@@ -39,7 +39,7 @@ jobs:
           fi
 
       - name: Build Angular application
-        run: npm run build -- --configuration production
+        run: npm run build -- --configuration production --base-href /aboutme/
 
       - name: Upload artifact to GitHub Pages
         uses: actions/upload-pages-artifact@v3
