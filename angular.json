@@ -23,7 +23,7 @@
           "options": {
             "outputPath": "dist/aboutme",
             "browser": "src/main.ts",
-            "polyfills": ["zone.js"],
+            "polyfills": [],
             "tsConfig": "tsconfig.app.json",
             "inlineStyleLanguage": "scss",
             "assets": [
@@ -32,15 +32,12 @@
                 "input": "public"
               }
             ],
-            "styles": ["src/styles.scss"],
-            "ssr": false,
-            "prerender": false
+            "styles": ["src/styles.scss"]
           },
           "configurations": {
             "production": {
               "baseHref": "/",
-              "outputHashing": "all",
-              "prerender": true
+              "outputHashing": "all"
             },
             "development": {
               "optimization": false,
