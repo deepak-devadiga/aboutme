@@ -35,11 +35,12 @@ jobs:
           PORTFOLIO_CONFIG_JSON: ${{ secrets.PORTFOLIO_CONFIG_JSON }}
         run: |
           if [ -n "$PORTFOLIO_CONFIG_JSON" ]; then
+            mkdir -p public/assets
             echo "$PORTFOLIO_CONFIG_JSON" > public/assets/portfolio.config.json
           fi
 
       - name: Build Angular application
-        run: npm run build -- --configuration production --base-href /aboutme/
+        run: npm run build -- --configuration production --base-href /
 
       - name: Upload artifact to GitHub Pages
         uses: actions/upload-pages-artifact@v3
